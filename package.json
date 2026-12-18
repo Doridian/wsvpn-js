@@ -23,6 +23,6 @@
   "license": "BSD-3-Clause",
   "devDependencies": {
     "rimraf": "6.1.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
